@@ -454,3 +454,7 @@ lyr_OzoneO38h2dcbrimgsrclegendleg_8a9ff3png_12.setOpacity(0.75);
 lyr_OzoneO38h1erdcbrimgsrclegendleg_8a9ff3png_13.setOpacity(0.75);
 lyr_NO28h2dcbrimgsrclegendleg_317c92png_14.setOpacity(0.75);
 lyr_NO28h1erdcbrimgsrclegendleg_317c92png_15.setOpacity(0.75);
+
+
+// Stations meteo du 2 dec. au-dessus des rasters de temperature
+lyr_Stationsmtoofficielles2dc_16.setZIndex(1000);
