@@ -433,3 +433,24 @@ lyr_Stationsmtoofficielles1erdc_20.set('fieldLabels', {'Nom': 'no label', 'Code'
 lyr_Stationsmtoofficielles1erdc_20.on('precompose', function(evt) {
     evt.context.globalCompositeOperation = 'normal';
 });
+
+// Rasters de temperature semi-transparents (le fond de carte reste lisible)
+lyr_Tempratureminimale2dcforteinversionbrimgsrclegendleg_082be8png_17.setOpacity(0.6);
+lyr_Tempratureminimale1erdcsansinversionbrimgsrclegendleg_082be8png_19.setOpacity(0.6);
+lyr_SofiaAltitudeCopernicus30m_18.setOpacity(0.6);
+
+// Rasters de pollution un peu transparents
+lyr_DiffrencePM10capteurscitoyens2dcmoins1erdcbrimgsrclegendleg_dd7d62png_2.setOpacity(0.75);
+lyr_PM108h2dccapteurscitoyensbrimgsrclegendleg_11ac51png_3.setOpacity(0.75);
+lyr_PM108h1erdccapteurscitoyensbrimgsrclegendleg_11ac51png_4.setOpacity(0.75);
+lyr_DiffrencePM252dcmoins1erdcbrimgsrclegendleg_dd7d62png_5.setOpacity(0.75);
+lyr_PM258h2dccapteurscitoyensbrimgsrclegendleg_be10d2png_6.setOpacity(0.75);
+lyr_PM258h1erdccapteurscitoyensbrimgsrclegendleg_be10d2png_7.setOpacity(0.75);
+lyr_BenzneC6H68h2dcbrimgsrclegendleg_26cf2epng_8.setOpacity(0.75);
+lyr_BenzneC6H68h1erdcbrimgsrclegendleg_26cf2epng_9.setOpacity(0.75);
+lyr_PM108h2dcstationsofficiellesbrimgsrclegendleg_11ac51png_10.setOpacity(0.75);
+lyr_PM108h1erdcstationsofficiellesbrimgsrclegendleg_11ac51png_11.setOpacity(0.75);
+lyr_OzoneO38h2dcbrimgsrclegendleg_8a9ff3png_12.setOpacity(0.75);
+lyr_OzoneO38h1erdcbrimgsrclegendleg_8a9ff3png_13.setOpacity(0.75);
+lyr_NO28h2dcbrimgsrclegendleg_317c92png_14.setOpacity(0.75);
+lyr_NO28h1erdcbrimgsrclegendleg_317c92png_15.setOpacity(0.75);
